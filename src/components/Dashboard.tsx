@@ -238,6 +238,10 @@ export default function Dashboard() {
 
   // Add demo cameras on mount
   useEffect(() => {
+
+    
+    if (cameras.length > 0) return;
+
     const demoCameras: Camera[] = [
       { id: 'cam-1', label: 'CAM 01', location: 'Main Entrance', isActive: true, agentState: 'IDLE', currentThreatScore: 0 },
       { id: 'cam-2', label: 'CAM 02', location: 'East Corridor', isActive: true, agentState: 'IDLE', currentThreatScore: 0 },
